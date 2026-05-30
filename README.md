@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hey, I'm TheRoyalMisfit ✨
 
-<!--
-**theroyalmisfit/theroyalmisfit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> *"Make it exist first. Then make it good."*
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛩️ `Aerospace` &nbsp; 🧠 `Strategy, Finance, & AI` &nbsp; 🐱 `Cat Mom` &nbsp; 🗺️ `Third World Kid`
+
+---
+
+## About Me
+
+- 🔧 Obsessed with making complex systems simpler
+- 📐 Strategy & finance by training, digital tinkerer by nature
+- 🤖 Here to learn more about the git-verse, break things and (maybe) fix 'em?
+- 🐱 Managed by Kiwi, a grey tabby who fetches AND supervises my standups
+
+---
+
+## Currently Obsessing Over
+
+ 🗂️ **Visual management** ☁️ **Data architecture** 🧩 **AI x Process design** 📈 **Thoughtful investing**
+
+---
+
+## Fun Facts
+
+- 🎬 True crime documentary? Already watched it. Ask me anything.
+- 🎶 Bollywood on the playlist. Always. Non-negotiable. Sometimes Bad Bunny. 
+- 🗺️ Traveler & family trip architect. I make the bookings.
+- 🐾 Kiwi has an opinion on everything I do. She's right about 80% of the time.
+
+---
